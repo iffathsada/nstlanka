@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - NST LANKA HOLDINGS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <section class="page-header" style="background-color: #001f3f; color: white; text-align: center; padding: 40px 20px; margin-top: 85px;">
+        <h1 id="faq-main-title" style="font-size: 2.3rem; font-weight: 800; margin: 0;">Frequently Asked Questions (FAQ)</h1>
+        <p id="faq-sub-title" style="color: #ffcc00; font-size: 1rem; margin-top: 5px; font-weight: 500;">அடிக்கடி கேட்கப்படும் கேள்விகள் மற்றும் பதில்கள்</p>
+    </section>
+
+    <div class="faq-wrapper">
+        <div class="faq-container">
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q1-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a1-text">Loading Answer...</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q2-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a2-text">Loading Answer...</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q3-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a3-text">Loading Answer...</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q4-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a4-text">Loading Answer...</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q5-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a5-text">Loading Answer...</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span id="q6-text">Loading Question...</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p id="a6-text">Loading Answer...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <script>
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) item.classList.remove('active');
+                });
+                faqItem.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

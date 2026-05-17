@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect With Us | NST Lanka Holdings</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* சோசியல் மீடியா கிரிட் ஸ்டைல் */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 40px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .social-card {
+            background: #ffffff;
+            border: 1px solid #eef0f2;
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .social-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+        .social-icon-wrapper {
+            width: 70px;
+            height: 70px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+        /* பிராண்ட் பிரத்யேக நிறங்கள் */
+        .bg-whatsapp { background: #25D366; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2); }
+        .bg-facebook { background: #1877F2; box-shadow: 0 4px 12px rgba(24, 119, 242, 0.2); }
+        .bg-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); box-shadow: 0 4px 12px rgba(220, 39, 67, 0.2); }
+        .bg-youtube { background: #FF0000; box-shadow: 0 4px 12px rgba(255, 0, 0, 0.2); }
+        .bg-tiktok { background: #000000; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+        .bg-gmb { background: #4285F4; box-shadow: 0 4px 12px rgba(66, 133, 244, 0.2); }
+        .bg-linkedin { background: #0077B5; box-shadow: 0 4px 12px rgba(0, 119, 181, 0.2); }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 25px;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            width: 85%;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+        .social-btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <section class="page-header" style="background-color: #001f3f; color: white; text-align: center; padding: 50px 20px;">
+        <h1 style="font-size: 2.5rem; font-weight: 800; margin: 0;"> Our Social Networks</h1>
+        <p style="color: #ffcc00; font-size: 1.1rem; margin-top: 8px; font-weight: 500;">Follow us for daily wholesale stock updates, container arrivals & product videos</p>
+    </section>
+
+    <div class="social-grid">
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-whatsapp">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">WhatsApp Community</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Get direct wholesale price lists and stock availability alerts instantly on your mobile.</p>
+            <a href="https://chat.whatsapp.com/YOUR_COMMUNITY_LINK" target="_blank" class="social-btn bg-whatsapp">
+                Join Community
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-facebook">
+                <i class="fab fa-facebook-f"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">Facebook Page</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Follow us for our daily shop activities, new arrivals, and customer testimonials.</p>
+            <a href="https://www.facebook.com/YOUR_FB_PAGE" target="_blank" class="social-btn bg-facebook">
+                Like & Follow
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-instagram">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">Instagram</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Check out high-quality catalog images and product showcase shorts of our spare parts.</p>
+            <a href="https://www.instagram.com/YOUR_INSTA" target="_blank" class="social-btn bg-instagram">
+                Follow Us
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-youtube">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">YouTube Channel</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Watch unboxing videos of fresh china shipments and unedited component quality reviews.</p>
+            <a href="https://www.youtube.com/YOUR_CHANNAL" target="_blank" class="social-btn bg-youtube">
+                Subscribe
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-tiktok">
+                <i class="fab fa-tiktok"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">TikTok</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Watch trending short videos of warehouse stocks packing and delivery dispatches.</p>
+            <a href="https://www.tiktok.com/@YOUR_TIKTOK" target="_blank" class="social-btn bg-tiktok">
+                Watch Videos
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-gmb">
+                <i class="fab fa-google"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">Google Business (GMB)</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Find our exact warehouse location on map, working hours, and write your verified reviews.</p>
+            <a href="https://maps.google.com/?q=YOUR_BUSINESS_LOCATION" target="_blank" class="social-btn bg-gmb">
+                View on Map
+            </a>
+        </div>
+
+        <div class="social-card">
+            <div class="social-icon-wrapper bg-linkedin">
+                <i class="fab fa-linkedin-in"></i>
+            </div>
+            <h3 style="color: #001f3f; margin: 10px 0 5px 0; font-weight: 700;">LinkedIn</h3>
+            <p style="color: #666; font-size: 0.9rem; margin: 0; line-height: 1.5;">Connect with our corporate profile for supply chain partnerships and commercial wholesale trade.</p>
+            <a href="https://www.linkedin.com/company/YOUR_LINKEDIN" target="_blank" class="social-btn bg-linkedin">
+                Connect Profile
+            </a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

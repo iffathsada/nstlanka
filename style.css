@@ -1,0 +1,477 @@
+/* ==========================================================================
+   1. பொதுவான அமைப்பு (General Setup - பின்னணி லைட் புளூவாக மாற்றப்பட்டுள்ளது)
+   ========================================================================== */
+body { 
+    margin: 0; 
+    font-family: 'Poppins', sans-serif; 
+    /* நீங்கள் கேட்டபடி மெனு பாருக்கு கீழே உள்ள பின்னணி அழகான லைட் புளூவாக மாற்றப்பட்டுள்ளது */
+    background-color: #eef5fc; 
+    color: #333; 
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. Smart Navbar Design (அசல் நேவி புளூ நிறம் அப்படியே பாதுகாக்கப்பட்டுள்ளது)
+   ========================================================================== */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #001f3f; /* அசல் நேவி புளூ */
+    padding: 10px 5%; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo { 
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 55px; 
+    width: auto;
+    display: block;
+    object-fit: contain; 
+}
+
+.logo-text {
+    font-size: 1.5rem; 
+    font-weight: bold; 
+    color: #ffcc00; /* அசல் தங்க மஞ்சள் */
+}
+
+.nav-links { 
+    display: flex; 
+    list-style: none; 
+    gap: 25px; 
+    margin: 0; 
+    padding: 0; 
+}
+
+.nav-links a { 
+    color: white; 
+    text-decoration: none; 
+    font-weight: 500; 
+    transition: 0.3s; 
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover { color: #ffcc00; }
+
+.lang-switch {
+    display: flex;
+    gap: 5px;
+}
+
+.lang-switch button {
+    background: #ffcc00; 
+    border: none; 
+    padding: 6px 12px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-weight: bold; 
+    transition: 0.3s;
+    font-size: 0.8rem;
+}
+
+.lang-switch button:hover { background: white; color: #001f3f; }
+
+/* ==========================================================================
+   3. Hero Section (Home Page)
+   ========================================================================== */
+.hero-section { 
+    display: flex; 
+    align-items: center; 
+    padding: 60px 6%; 
+    min-height: 70vh; 
+}
+
+.hero-container {
+    display: flex;
+    align-items: center; 
+    gap: 40px;
+    width: 100%;
+}
+
+.hero-left { 
+    flex: 1.1; 
+}
+
+.hero-right { 
+    flex: 0.9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-left h1 { 
+    font-size: 2.8rem; 
+    color: #001f3f; 
+    line-height: 1.2; 
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.business-info {
+    /* லைட் புளூ பின்னணியில் பளிச்சென்று தெரிய சுத்தமான வெள்ளை நிற கார்டாக மாற்றப்பட்டுள்ளது */
+    background: #ffffff; 
+    padding: 25px;
+    border-left: 6px solid #ffcc00; 
+    margin: 25px 0;
+    border-radius: 0 15px 15px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+#sub-title {
+    color: #001f3f;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+#desc-text {
+    color: #444;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.features-list { list-style: none; padding: 0; margin-top: 25px; }
+.features-list li { 
+    font-size: 1.1rem; 
+    font-weight: 600; 
+    color: #001f3f; 
+    margin-bottom: 12px; 
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ==========================================================================
+   4. Media & Video Box Setup
+   ========================================================================== */
+.video-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important; 
+}
+
+.promo-video { 
+    width: 100%; 
+    height: auto;
+    aspect-ratio: 16 / 9; 
+    object-fit: cover; 
+    border-radius: 0px !important; 
+    box-shadow: none !important; 
+    background: transparent !important; 
+    border: none !important;
+}
+
+.wa-button {
+    display: inline-block; 
+    background: #25d366; 
+    color: white; 
+    padding: 15px 35px;
+    text-decoration: none; 
+    border-radius: 50px; 
+    font-weight: bold; 
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.wa-button:hover { 
+    background: #1ebe57; 
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* ==========================================================================
+   5. Products Grid Section - Premium Style (Home Page & Products Page)
+   ========================================================================== */
+.products-grid-container { 
+    padding: 60px 8%; 
+    /* லைட் புளூ பின்னணியுடன் கச்சிதமாக இணையும்படி மாற்றப்பட்டுள்ளது */
+    background-color: transparent; 
+}
+
+.section-title {
+    color: #001f3f; 
+    font-size: 2.2rem; 
+    font-weight: 800; 
+    text-align: center; 
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center; 
+    color: #666; 
+    margin-bottom: 40px; 
+    font-size: 1.05rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    /* லைட் புளூ பின்னணியில் கார்டுகள் தனியாகவும் அழகாகவும் தெரிய சுத்தமான வெள்ளை நிறம் */
+    background: #ffffff; 
+    color: #001f3f;
+    padding: 18px 22px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-left: 5px solid #ffcc00;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    background: #001f3f;
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 31, 63, 0.15);
+}
+
+.product-card i {
+    font-size: 1.2rem;
+    color: #ffcc00;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover i {
+    color: #fff;
+}
+
+/* ==========================================================================
+   6. About Us Page Styles
+   ========================================================================== */
+.about-grid {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+}
+
+.about-text { flex: 1.2; }
+.about-image { flex: 0.8; }
+
+.categories-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.cat-item {
+    background: #ffffff; /* கார்டுகள் தனித்துத் தெரிய வெள்ளை நிறம் */
+    color: #001f3f;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-left: 4px solid #ffcc00;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    transition: 0.3s ease;
+}
+
+.cat-item:hover {
+    background: #001f3f;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,31,63,0.1);
+}
+
+/* ==========================================================================
+   7. Mobile Responsiveness (மொபைல் போன் வடிவமைப்பு)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero-container { flex-direction: column; text-align: center; }
+    .hero-right { width: 100%; }
+    .hero-left h1 { font-size: 2.2rem; }
+    .business-info { border-left: none; border-top: 6px solid #ffcc00; border-radius: 15px; }
+    .navbar { padding: 10px 20px; }
+}
+
+@media (max-width: 768px) {
+    .nav-links { display: none; } 
+    .hero-section { padding: 40px 5%; }
+    .about-grid { flex-direction: column; text-align: center; gap: 30px; }
+    .about-text h2 { font-size: 1.6rem; }
+    .categories-list-grid { grid-template-columns: 1fr; }
+}
+/* மெனு பார் மறைப்பதைத் தடுத்து தலைப்பைக் கீழே கொண்டு வர */
+.page-header {
+    margin-top: 85px !important; /* மெனு பாரின் உயரத்திற்கு ஏற்ப கீழே தள்ளும் */
+    position: relative;
+    z-index: 1;
+}
+/* ==========================================================================
+   9. நளினமான வினா-விடை வடிவமைப்பு (Premium FAQ Section Styles)
+   ========================================================================== */
+.faq-wrapper {
+    padding: 60px 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.faq-container {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background: #ffffff; /* லைட் புளூ பின்னணியில் தெளிவாகத் தெரியும் வெள்ளை நிறம் */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 31, 63, 0.03);
+    border: 1px solid #eef2f6;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #001f3f; /* அசல் நேவி புளூ */
+    transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #f4f8fc; /* லேசான ஹோவர் எஃபெக்ட் */
+}
+
+.faq-question i {
+    font-size: 1rem;
+    color: #ffcc00; /* தங்க மஞ்சள் நிற அம்பு குறி */
+    transition: transform 0.3s ease;
+}
+
+/* பதில் பகுதி ஆரம்பத்தில் மறைந்திருக்கும் */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #fafbfc;
+    border-top: 1px solid transparent;
+}
+
+.faq-answer p {
+    padding: 20px 25px;
+    margin: 0;
+    color: #444444;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* ஆக்டிவ் ஆகும் போது விடை விரிவடையும் விதம் (Active State Logic) */
+.faq-item.active {
+    border-color: #001f3f;
+    box-shadow: 0 6px 18px rgba(0, 31, 63, 0.06);
+}
+
+.faq-item.active .faq-question {
+    background-color: #eef5fc; /* லைட் புளூ பின்னணி */
+}
+
+.faq-item.active .faq-question i {
+    transform: rotate(180deg); /* அம்பு குறி தலைகீழாக மாறும் அனிமேஷன் */
+}
+
+.faq-item.active .faq-answer {
+    max-height: 300px; /* விடை முழுமையாகத் தெரிய அதிகபட்ச உயரம் */
+    border-top: 1px solid #eef2f6;
+}
+
+/* மொபைல் போன்களுக்கான வடிவமைப்பு */
+@media (max-width: 768px) {
+    .faq-wrapper { padding: 40px 5%; }
+    .faq-question { padding: 15px 20px; font-size: 0.95rem; }
+    .faq-answer p { padding: 15px 20px; font-size: 0.9rem; }
+}
+/* ஸ்லைடர் கொள்கலன் (Slider Container) */
+.slider-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 20px auto;
+    height: 400px; /* உங்கள் தேவைக்கேற்ப உயரத்தை மாற்றிக்கொள்ளலாம் */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ஸ்லைடர் பகுதி */
+.slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* தனித்தனி படங்கள் */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out; /* படம் மாறும் வேகம் (Smooth Fade) */
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* படம் உடையாமல் கச்சிதமாக பொருந்தும் */
+}
+
+/* தற்போது காட்டும் படம் மட்டும் தெரிய செய்ய */
+.slide.active {
+    opacity: 1;
+}
+
+/* நெக்ஸ்ட் மற்றும் பிரிவியஸ் பட்டன்கள் */
+.prev-btn, .next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 31, 63, 0.5); /* நமது தீம் கலரான டார்க் ப்ளூ (Opacity உடன்) */
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+.prev-btn:hover, .next-btn:hover {
+    background: #001f3f; /* ஹோவர் செய்யும்போது முழு டார்க் ப்ளூ */
+}

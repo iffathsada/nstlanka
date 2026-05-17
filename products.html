@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | NST Lanka Holdings</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* மொபைல் போன்களில் லேஅவுட் கச்சிதமாகத் தெரிய சிறிய CSS */
+        @media (max-width: 768px) {
+            .products-layout {
+                flex-direction: column !important;
+            }
+            .sidebar-categories {
+                flex: 1 !important;
+                position: static !important;
+                margin-bottom: 20px;
+            }
+            .parts-display-area {
+                flex: 1 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <section class="page-header" style="background-color: #001f3f; color: white; text-align: center; padding: 40px 20px; margin-top: 85px;">
+        <h1 id="product-page-title" style="font-size: 2.3rem; font-weight: 800; margin: 0;">Our Spare Parts Wholesale Catalog</h1>
+        <p style="color: #ffcc00; font-size: 1rem; margin-top: 5px; font-weight: 500;">Direct Importer from China - High Quality Components</p>
+    </section>
+
+    <div class="products-layout" style="display: flex; padding: 40px 5%; gap: 30px;">
+        
+        <aside class="sidebar-categories" style="flex: 0.3; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); height: fit-content; position: sticky; top: 90px;">
+            <h3 style="color: #001f3f; margin-top: 0; border-bottom: 3px solid #ffcc00; padding-bottom: 10px; font-weight: 700;">Categories</h3>
+            <ul class="sidebar-menu-list" style="list-style: none; padding: 0; margin: 0;">
+                </ul>
+        </aside>
+
+        <main class="parts-display-area" style="flex: 0.7;">
+            <div style="background: rgba(0,31,63,0.02); padding: 15px 20px; border-radius: 8px; margin-bottom: 25px; border-left: 5px solid #001f3f;">
+                <h2 id="current-category-name" style="color: #001f3f; margin: 0; font-size: 1.6rem; font-weight: 700;">Loading Category...</h2>
+            </div>
+            
+            <div id="parts-grid" class="products-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px;">
+                </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
